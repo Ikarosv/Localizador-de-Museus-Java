@@ -1,5 +1,16 @@
 # 🏛️ Localizador de Museus (Java)
 
+API em Java e Spring Boot para localizar museus e consultar tipos de acervo.
+
+## Por onde começar
+
+- [src/main/java/com/betrybe/museumfinder/controller/MuseumController.java](./src/main/java/com/betrybe/museumfinder/controller/MuseumController.java)
+- [src/main/java/com/betrybe/museumfinder/controller/CollectionTypeController.java](./src/main/java/com/betrybe/museumfinder/controller/CollectionTypeController.java)
+
+## Sugestão de validação
+
+Mostrar uma consulta por localização e a resposta quando nenhum museu é encontrado.
+
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
